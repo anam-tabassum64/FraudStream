@@ -1,0 +1,8 @@
+{
+    "total_transactions": 6362620,
+    "fraud_transactions": 8213,
+    "legitimate_transactions": 6354407,
+    "fraud_rate_percent": 0.1291,
+    "total_transaction_amount": 1144392944759.7754,
+    "average_transaction_amount": 179861.90354913156
+}

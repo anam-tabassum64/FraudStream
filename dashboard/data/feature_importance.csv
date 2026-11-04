@@ -1,0 +1,17 @@
+feature,importance
+origin_error,0.353593
+origin_balance_change,0.224913
+origin_balance_after,0.102217
+origin_balance_before,0.059573
+amount_log,0.055921
+transaction_amount,0.052142
+transaction_type_encoded_1,0.05096
+transaction_type_encoded_3,0.034017
+destination_balance_change,0.019829
+destination_error,0.011686
+transaction_type_encoded_0,0.010704
+destination_balance_after,0.00918
+transaction_type_encoded_2,0.007984
+destination_balance_before,0.004673
+time_step,0.001336
+transaction_type_encoded_4,0.001271

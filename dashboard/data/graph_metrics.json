@@ -1,0 +1,8 @@
+{
+    "vertices": 3277509,
+    "edges": 2770409,
+    "fraud_edges": 8213,
+    "accounts_involved_in_fraud": 16382,
+    "pagerank_iterations": 3,
+    "pagerank_note": "Scores were nearly identical; not interpreted as a risk ranking."
+}

@@ -1,0 +1,13 @@
+{
+    "PR_AUC": 1.0,
+    "ROC_AUC": 1.0,
+    "Precision": 0.9993,
+    "Recall": 0.9995,
+    "F1_Score": 0.9994,
+    "Train_Rows": 5069097,
+    "Test_Rows": 1293523,
+    "Model": "Weighted Random Forest",
+    "Trees": 50,
+    "Max_Depth": 8,
+    "Split": "Chronological 80/20"
+}

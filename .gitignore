@@ -1,0 +1,28 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Model binaries
+*.joblib
+*.pkl
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
